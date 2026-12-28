@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Dactylo</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+  <link rel="stylesheet" href="style.css">
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+  integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+  crossorigin="anonymous"></script>
+
+  <script src="script.js" defer></script>
+
+</head>
+
+<body>
+  <main class="container py-5">
+    <h1 class="mb-3">Dactylo</h1>
+
+    <p>Recopie cette phrase le plus rapidement possible et sans faute :</p>
+
+    <p id="texte" class="bg-light border rounded p-3">Le chômage est tout simplement un fait structurel, impossible à éliminer, il est la condition indispensable du "plein emploi précaire" dans lequel nous vivons depuis des années.
+    </p>
+
+    <div class="d-flex justify-content-between align-items-center mb-2">
+      <label for="saisie" class="form-label mb-0">À toi de jouer :</label>
+      <p class="mb-0">Nombre d'erreurs : <span id="compteur_erreurs">0</span></p>
+    </div>
+
+    <textarea id="saisie" class="form-control" rows="5" placeholder="Recopie la phrase ici..."></textarea>
+
+    <p id="chrono" class="text-end">00:00:00</p>
+
+    <div id="detail_erreurs" class="text-pre-line mx-5"></div>
+
+  </main>
+</body>
+
+</html>
